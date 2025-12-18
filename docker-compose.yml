@@ -1,0 +1,26 @@
+version: '3.8'
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_USER: postgres
+      POSTGRES_DB: big_death_bot
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+  app:
+    build: .
+    depends_on:
+      - db
+    environment:
+      - DATABASE_URL=postgresql://postgres:postgres@db:5432/big_death_bot
+      - REQUESTS_PER_MINUTE=20
+      - USER_AGENT=big-death-bot/0.1
+    volumes:
+      - .:/app
+    command: ["python", "-m", "crawler", "report", "--period", "2025-12-01:2025-12-15"]
+volumes:
+  pgdata:
+

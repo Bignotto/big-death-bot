@@ -1,0 +1,10 @@
+PERIOD_START: "2025-12-01T00:00:00"
+PERIOD_END: "2025-12-15T23:59:59"
+MAX_SOURCES_PER_ENTITY: 5
+REQUESTS_PER_MINUTE: 20
+USER_AGENT: "big-death-bot/0.1 (+contact@example.com)"
+LLM_PROVIDER: null
+LLM_MODEL: null
+DATABASE_URL: "postgresql://postgres:postgres@localhost:5432/big_death_bot"
+RUN_MODE: "both"
+

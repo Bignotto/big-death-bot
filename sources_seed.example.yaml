@@ -1,0 +1,10 @@
+cities:
+  "Ribeirão Preto/SP":
+    - "https://exemplo.jornal.local/obituario-ribeirao"
+  "Curitiba/PR":
+    - "https://exemplo.prefeitura.curitiba.br/falecimentos"
+
+funerarias:
+  "Funerária X::Ribeirão Preto/SP":
+    - "https://funeraria-x.com.br/obituario"
+
